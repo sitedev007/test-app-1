@@ -11,7 +11,7 @@ RUN apt-get update && apt-get install -y \
 
 # Add NodeSource Node.js 22 repo and install nodejs
 RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - && \
-    apt-get install -y nodejs && \
+    apt-get install -y nodejs dos2unix && \
     apt-get clean
 
 
