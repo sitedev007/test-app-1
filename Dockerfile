@@ -33,7 +33,7 @@ USER 10002
 RUN cd /home/node/lib && npm install && rm package.json
 
 # Expose the port will use
-EXPOSE 3001
+EXPOSE 4000
 
 WORKDIR /home/node
 
