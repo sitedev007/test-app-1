@@ -6,10 +6,10 @@ ls -lda /usr/script
 
 
 #echo "Script contents:"
-#cat -v $MY_SCRIPT_FILE_PATH
+cp $MY_SCRIPT_FILE_PATH /tmp/deploy_script.sh
 
 echo "Removing carriage returns from script file..."
-dos2unix $MY_SCRIPT_FILE_PATH
+dos2unix /tmp/deploy_script.sh
 
 # run the script
-bash $MY_SCRIPT_FILE_PATH
+bash /tmp/deploy_script.sh
